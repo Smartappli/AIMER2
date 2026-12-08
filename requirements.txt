@@ -39,7 +39,7 @@ psycopg==3.3.9
 a# git+https://github.com/pycaret/pycaret.git
 pydantic==2.14.4
 pyopenssl==26.5.1
-pypdf==7.3.0
+pypdf==7.3.1
 pymemcache==4.0.0
 python-decouple==3.8
 redis==8.2.0
